@@ -151,7 +151,7 @@ Original:
       <name>Terminology</name>
 
       <t>This document reuses most of the terminology from <xref
-      section="2" target="RFC6877" /> and additionally defines the following terms:</t>
+      section="2" target="RFC6877" /> and additionally uses the following terms:</t>
 
       <dl spacing="normal" newline="false">
           <dt>CLAT node:</dt><dd>A node (a host or a router) that performs CLAT
@@ -169,6 +169,8 @@ Original:
           to hosts and facilitates connectivity to IPv4-only destinations
           using NAT64 <xref target="RFC6146" /> as it is required by the
           464XLAT architecture <xref target="RFC6877" />.</dd>
+
+          <dt>NAT44:</dt><dd>Network Address Translation from IPv4 to IPv4.</dd>
 
           <dt>Native IPv4 (such as in 'native IPv4 connectivity' or 'native
           IPv4 default gateway'):</dt><dd>IPv4 connectivity provided by the network
